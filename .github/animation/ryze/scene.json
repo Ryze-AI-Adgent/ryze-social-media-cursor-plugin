@@ -1,0 +1,46 @@
+{
+  "id": "P08",
+  "title": "Review Instagram post analytics",
+  "prompt": "Summarize a sample post.",
+  "left_title": "Review a post manually",
+  "right_title": "Cursor + Ryze AI",
+  "left_steps": [
+    "Open the post's account insights",
+    "Record the shown engagement counts",
+    "Add likes and comments"
+  ],
+  "right_steps": [
+    "Connect Instagram once",
+    "Ask Cursor for the post's analytics"
+  ],
+  "left_note": "One fictional post. Reads only.",
+  "right_note": "Documented read path. No publishing.",
+  "right_kind": "documented",
+  "result_title": "Sample Instagram post",
+  "rows": [
+    [
+      "Likes",
+      "42"
+    ],
+    [
+      "Comments",
+      "8"
+    ],
+    [
+      "Likes + comments",
+      "50"
+    ]
+  ],
+  "evidence": "README.md; .cursor-plugin/plugin.json; mcp.json",
+  "icon": "logo-sq.png",
+  "left_action": "manual",
+  "files": [],
+  "left_origin": "Instagram insights",
+  "left_target": "Sample post statistics",
+  "left_button": "Add likes and comments",
+  "right_actor": "Cursor",
+  "right_state": "Instagram connected",
+  "right_button": "Read sample post stats",
+  "right_progress": "Reading sample engagement…",
+  "right_done": "42 likes · 8 comments"
+}
